@@ -4,8 +4,7 @@ class Aether < Formula
   version "0.3.2"
 
   url "https://github.com/aetherontap/aether/releases/download/v0.3.2/aether-v0.3.2-macos-universal.tar.gz"
-  # Replace with actual SHA256 after first release build completes:
-  sha256 "PLACEHOLDER"
+  sha256 "f0cabbf2847098d77a4da87a500d2e3c994c81d67df08b7ece41530a51436276"
 
   depends_on :macos
 
